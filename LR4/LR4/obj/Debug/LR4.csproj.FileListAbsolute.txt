@@ -1,0 +1,8 @@
+E:\EducationTrash\KSISLABs\LR4\LR4\LR4\bin\Debug\LR4.exe.config
+E:\EducationTrash\KSISLABs\LR4\LR4\LR4\bin\Debug\LR4.exe
+E:\EducationTrash\KSISLABs\LR4\LR4\LR4\bin\Debug\LR4.pdb
+E:\EducationTrash\KSISLABs\LR4\LR4\LR4\obj\Debug\LR4.csproj.AssemblyReference.cache
+E:\EducationTrash\KSISLABs\LR4\LR4\LR4\obj\Debug\LR4.csproj.CoreCompileInputs.cache
+E:\EducationTrash\KSISLABs\LR4\LR4\LR4\obj\Debug\LR4.exe
+E:\EducationTrash\KSISLABs\LR4\LR4\LR4\obj\Debug\LR4.pdb
+E:\EducationTrash\KSISLABs\LR4\LR4\LR4\obj\Debug\LR4.exe.config
